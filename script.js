@@ -7,9 +7,10 @@ function diminuir() {
     document.getElementById("texto").style.color = "#000000ff";
 }
 function ligar() {
-    document.getElementById("lampada").src = "img/Acesa.png";
+    document.getElementById("lampada").src = "Acesa.png";
 }
 
 function desligar() {
-    document.getElementById("lampada").src = "img/Apagada.png";
+    document.getElementById("lampada").src = "Apagada.png";
+
 }
